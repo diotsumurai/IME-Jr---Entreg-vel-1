@@ -1,0 +1,35 @@
+/*Navegação*/
+
+body nav{
+    font-size: large;
+    border-bottom: 1px solid #fff;
+}
+
+/*Título*/
+
+body h1 {
+    font-family: Helvetica;
+    text-align: center;
+}
+
+/*Imagem*/
+
+.container-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container-logo img{
+    max-width: 100%;
+    height:auto;
+    width: 1000px;
+    border: 3px solid #fff;
+}
+
+/*Fundo*/
+
+body{
+    background-color: #a4a4a4;
+}
